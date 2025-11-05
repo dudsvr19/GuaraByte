@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro - GuaraByte</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cadastro-container">
+    
+    <!-- Foto de perfil acima do formulário -->
+    <label for="foto" class="foto-label">
+      <img id="preview" src="imagem/perfilpadrao.png" alt="Foto de perfil" class="foto-icone" />
+      <p>Adicione uma foto</p>
+    </label>
+    <input type="file" id="foto" accept="image/*" style="display: none" />
+
+    <!-- Formulário de cadastro -->
+    <form>
+      <input type="text" placeholder="Nome" required />
+      <input type="email" placeholder="Email" required />
+      <input type="text" placeholder="CPF" required />
+      <input type="password" placeholder="Senha" required />
+      <input type="password" placeholder="Confirme a senha" required />
+      <button type="submit" onclick="window.location.href='inicio.html'">Concluído</button>
+    </form>
+  </div>
+
+  <!-- Script para mostrar a imagem escolhida -->
+  <script>
+    function mostrarFoto(event) {
+      const imagem = document.getElementById('preview');
+      imagem.src = URL.createObjectURL(event.target.files[0]);
+    }
+
+    document.getElementById('foto').addEventListener('change', mostrarFoto);
+  </script>
+</body>
+</html>

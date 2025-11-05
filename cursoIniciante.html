@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GuaraByte - Cursos Iniciante</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8f6;
+      text-align: center;
+    }
+
+    .cursos-container {
+      max-width: 800px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .cursos-container h1 {
+      font-size: 32px;
+      color: #b71c1c;
+    }
+
+    .cursos-container p {
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .cursos-lista {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .curso-card {
+      background-color: #e0c1c1;
+      border-radius: 15px;
+      padding: 20px;
+      width: 220px;
+      text-align: left;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .curso-card h2 {
+      margin-top: 0;
+      color: #b71c1c;
+      font-size: 20px;
+    }
+
+    .curso-card p {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .curso-card a {
+      display: inline-block;
+      background-color: #b71c1c;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .curso-card a:hover {
+      background-color: #a31212;
+    }
+
+    .botao-concluir {
+      margin-top: 40px;
+    }
+
+    .botao-concluir button {
+      background-color: #4caf50;
+      color: white;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .botao-certificado {
+      margin-top: 20px;
+      display: none;
+    }
+
+    .botao-certificado a button {
+      background-color: #b71c1c;
+      color: white;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="cursos-container">
+    <h1>Cursos Iniciante</h1>
+    <p>Aprenda HTML e CSS com cursos gratuitos!</p>
+
+    <div class="cursos-lista">
+      <div class="curso-card">
+        <h2>Fundação Bradesco</h2>
+        <p>Crie um site simples com HTML e CSS.</p>
+        <a href="https://guiadeti.com.br/noticias/curso-de-criacao-de-sites-com-html-css-e-javascript-gratuito/" target="_blank">Acessar curso</a>
+      </div>
+
+      <div class="curso-card">
+        <h2>Cursa</h2>
+        <p>HTML e CSS para iniciantes com certificado.</p>
+        <a href="https://cursa.app/pt/curso-gratuito/html-e-css-para-iniciantes-fe" target="_blank">Acessar curso</a>
+      </div>
+
+      <div class="curso-card">
+        <h2>Origamid</h2>
+        <p>Curso completo com projeto prático.</p>
+        <a href="https://www.origamid.com/curso/html-e-css-para-iniciantes/" target="_blank">Acessar curso</a>
+      </div>
+
+      <div class="curso-card">
+        <h2>Rocketseat Discover</h2>
+        <p>Trilha visual com HTML, CSS e Git.</p>
+        <a href="https://app.rocketseat.com.br/journey/discover" target="_blank">Acessar curso</a>
+      </div>
+    </div>
+
+    <div class="botao-concluir">
+      <button onclick="concluirCurso()">Concluir Curso</button>
+    </div>
+
+    <div class="botao-certificado" id="certificado">
+      <a href="certificado.html">
+        <button>🎓 Gerar Certificado</button>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function concluirCurso() {
+      localStorage.setItem("cursoInicianteConcluido", "sim");
+      document.getElementById("certificado").style.display = "block";
+      alert("Parabéns! Você concluiu o curso e desbloqueou o certificado 🎉");
+    }
+
+    // Mostrar botão se já tiver concluído antes
+    window.onload = function () {
+      if (localStorage.getItem("cursoInicianteConcluido") === "sim") {
+        document.getElementById("certificado").style.display = "block";
+      }
+    };
+  </script>
+</body>
+</html>

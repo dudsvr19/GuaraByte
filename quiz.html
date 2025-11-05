@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz - Curso Iniciante</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8f6;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #b71c1c;
+    }
+
+    .pergunta {
+      background-color: #e0c1c1;
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 15px;
+      max-width: 600px;
+      text-align: left;
+    }
+
+    .pergunta h3 {
+      margin-top: 0;
+    }
+
+    .opcao {
+      margin: 5px 0;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background-color: #4caf50;
+      color: white;
+      cursor: pointer;
+    }
+
+    #resultado {
+      margin-top: 30px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    #certificado {
+      margin-top: 20px;
+      display: none;
+    }
+
+    #certificado a button {
+      background-color: #b71c1c;
+    }
+  </style>
+</head>
+<body>
+  <h1>Quiz - Cursos Básico de HTML, CSS e</h1>
+  <p>Responda as perguntas abaixo. Você precisa acertar pelo menos 35 para desbloquear o certificado.</p>
+
+  <form id="quizForm">
+    <div class="pergunta">
+      <h3>1. Qual tag HTML é usada para criar um parágrafo?</h3>
+      <label class="opcao"><input type="radio" name="q1" value="0" /> &lt;div&gt;</label><br />
+      <label class="opcao"><input type="radio" name="q1" value="1" /> &lt;p&gt;</label><br />
+      <label class="opcao"><input type="radio" name="q1" value="2" /> &lt;h1&gt;</label><br />
+      <label class="opcao"><input type="radio" name="q1" value="3" /> &lt;span&gt;</label>
+    </div>
+
+    <div class="pergunta">
+      <h3>2. Qual propriedade CSS altera a cor do texto?</h3>
+      <label class="opcao"><input type="radio" name="q2" value="0" /> font-size</label><br />
+      <label class="opcao"><input type="radio" name="q2" value="1" /> color</label><br />
+      <label class="opcao"><input type="radio" name="q2" value="2" /> background-color</label><br />
+      <label class="opcao"><input type="radio" name="q2" value="3" /> text-align</label>
+    </div>
+
+    <div class="pergunta">
+      <h3>3. Qual linguagem é usada para adicionar interatividade em páginas web?</h3>
+      <label class="opcao"><input type="radio" name="q3" value="0" /> HTML</label><br />
+      <label class="opcao"><input type="radio" name="q3" value="1" /> CSS</label><br />
+      <label class="opcao"><input type="radio" name="q3" value="2" /> JavaScript</label><br />
+      <label class="opcao"><input type="radio" name="q3" value="3" /> Python</label>
+    </div>
+
+    <div class="pergunta">
+      <h3>4. Qual ferramenta é recomendada para editar código no curso?</h3>
+      <label class="opcao"><input type="radio" name="q4" value="0" /> Word</label><br />
+      <label class="opcao"><input type="radio" name="q4" value="1" /> Excel</label><br />
+      <label class="opcao"><input type="radio" name="q4" value="2" /> Visual Studio Code</label><br />
+      <label class="opcao"><input type="radio" name="q4" value="3" /> Photoshop</label>
+    </div>
+
+    <div class="pergunta">
+      <h3>5. Qual atributo HTML define um link?</h3>
+      <label class="opcao"><input type="radio" name="q5" value="0" /> href</label><br />
+      <label class="opcao"><input type="radio" name="q5" value="1" /> src</label><br />
+      <label class="opcao"><input type="radio" name="q5" value="2" /> alt</label><br />
+      <label class="opcao"><input type="radio" name="q5" value="3" /> id</label>
+    </div>
+
+    <div class="pergunta">
+      <h3>6. Qual tag HTML é usada para criar uma lista não ordenada?</h3>
+      <label class="opcao"><input type="radio" name="q6" value="0" /> &lt;ol&gt;</label><br />
+      <label class="opcao"><input type="radio" name="q6" value="1" /> &lt;ul&gt;</label><br />
+      <label class="opcao"><input type="radio" name="q6" value="2" /> &lt;li&gt;</label><br />
+      <label class="opcao"><input type="radio" name="q6" value="3" /> &lt;dl&gt;</label>
+    </div>
+
+    <div class="pergunta">
+      <h3>7. Qual propriedade CSS centraliza texto?</h3>
+      <label class="opcao"><input type="radio" name="q7" value="0" /> text-align</label><br />
+      <label class="opcao"><input type="radio" name="q7" value="1" /> justify-content</label><br />
+      <label class="opcao"><input type="radio" name="q7" value="2" /> align-items</label><br />
+      <label class="opcao"><input type="radio" name="q7" value="3" /> margin</label>
+    </div>
+
+    <div class="pergunta">
+      <h3>8. Qual extensão de arquivo é usada para páginas HTML?</h3>
+      <label class="opcao"><input type="radio" name="q8" value="0" /> .css</label><br />
+      <label class="opcao"><input type="radio" name="q8" value="1" /> .js</label><br />
+      <label class="opcao"><input type="radio" name="q8" value="2" /> .html</label><br />
+      <label class="opcao"><input type="radio" name="q8" value="3" /> .php</label>
+    </div>
+
+    <div class="pergunta">
+      <h3>9. Qual tag HTML é usada para inserir uma imagem?</h3>
+      <label class="opcao"><input type="radio" name="q9" value="0" /> &lt;img&gt;</label><br />
+      <label class="opcao"><input type="radio" name="q9" value="1" /> &lt;image&gt;</label><br />
+      <label class="opcao"><input type="radio" name="q9" value="2" /> &lt;src&gt;</label><br />
+      <label class="opcao"><input type="radio" name="q9" value="3" /> &lt;pic&gt;</label>
+    </div>
+
+    <div class="pergunta">
+      <h3>10. Qual propriedade CSS define a cor de fundo?</h3>
+      <label class="opcao"><input type="radio" name="q10" value="0" /> color</label><br />
+      <label class="opcao"><input type="radio" name="q10" value="1" /> background-color</label><br />
+      <label class="opcao"><input type="radio" name="q10" value="2" /> border-color</label><br />
+      <label class="opcao"><input type="radio" name="q10" value="3" /> fill</label>
+    </div>
+
+    <div class="pergunta">
+        <h3>11. Qual tag HTML é usada para criar um link?</h3>
+        <label class="opcao"><input type="radio" name="q11" value="0" /> &lt;link&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q11" value="1" /> &lt;a&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q11" value="2" /> &lt;href&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q11" value="3" /> &lt;nav&gt;</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>12. Qual atributo HTML abre o link em uma nova aba?</h3>
+        <label class="opcao"><input type="radio" name="q12" value="0" /> target="_self"</label><br />
+        <label class="opcao"><input type="radio" name="q12" value="1" /> target="_blank"</label><br />
+        <label class="opcao"><input type="radio" name="q12" value="2" /> newtab="true"</label><br />
+        <label class="opcao"><input type="radio" name="q12" value="3" /> open="new"</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>13. Qual propriedade CSS altera o tamanho da fonte?</h3>
+        <label class="opcao"><input type="radio" name="q13" value="0" /> font-weight</label><br />
+        <label class="opcao"><input type="radio" name="q13" value="1" /> font-size</label><br />
+        <label class="opcao"><input type="radio" name="q13" value="2" /> text-transform</label><br />
+        <label class="opcao"><input type="radio" name="q13" value="3" /> size</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>14. Qual tag HTML representa um botão?</h3>
+        <label class="opcao"><input type="radio" name="q14" value="0" /> &lt;input type="submit"&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q14" value="1" /> &lt;button&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q14" value="2" /> &lt;btn&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q14" value="3" /> &lt;click&gt;</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>15. Qual seletor CSS aplica estilo a todos os parágrafos?</h3>
+        <label class="opcao"><input type="radio" name="q15" value="0" /> .p</label><br />
+        <label class="opcao"><input type="radio" name="q15" value="1" /> #p</label><br />
+        <label class="opcao"><input type="radio" name="q15" value="2" /> p</label><br />
+        <label class="opcao"><input type="radio" name="q15" value="3" /> *p</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>16. Qual valor de display CSS transforma um elemento em bloco?</h3>
+        <label class="opcao"><input type="radio" name="q16" value="0" /> inline</label><br />
+        <label class="opcao"><input type="radio" name="q16" value="1" /> block</label><br />
+        <label class="opcao"><input type="radio" name="q16" value="2" /> flex</label><br />
+        <label class="opcao"><input type="radio" name="q16" value="3" /> grid</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>17. Qual tag HTML define uma quebra de linha?</h3>
+        <label class="opcao"><input type="radio" name="q17" value="0" /> &lt;break&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q17" value="1" /> &lt;br&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q17" value="2" /> &lt;hr&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q17" value="3" /> &lt;line&gt;</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>18. Qual propriedade CSS define a borda de um elemento?</h3>
+        <label class="opcao"><input type="radio" name="q18" value="0" /> outline</label><br />
+        <label class="opcao"><input type="radio" name="q18" value="1" /> border</label><br />
+        <label class="opcao"><input type="radio" name="q18" value="2" /> frame</label><br />
+        <label class="opcao"><input type="radio" name="q18" value="3" /> edge</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>19. Qual tag HTML representa um título principal?</h3>
+        <label class="opcao"><input type="radio" name="q19" value="0" /> &lt;title&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q19" value="1" /> &lt;h1&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q19" value="2" /> &lt;header&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q19" value="3" /> &lt;head&gt;</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>20. Qual propriedade CSS define o espaço interno de um elemento?</h3>
+        <label class="opcao"><input type="radio" name="q20" value="0" /> margin</label><br />
+        <label class="opcao"><input type="radio" name="q20" value="1" /> padding</label><br />
+        <label class="opcao"><input type="radio" name="q20" value="2" /> spacing</label><br />
+        <label class="opcao"><input type="radio" name="q20" value="3" /> gap</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>21. Qual tag HTML é usada para agrupar conteúdo sem significado semântico?</h3>
+        <label class="opcao"><input type="radio" name="q21" value="0" /> &lt;section&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q21" value="1" /> &lt;article&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q21" value="2" /> &lt;div&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q21" value="3" /> &lt;aside&gt;</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>22. Qual propriedade CSS define o tipo de fonte?</h3>
+        <label class="opcao"><input type="radio" name="q22" value="0" /> font-style</label><br />
+        <label class="opcao"><input type="radio" name="q22" value="1" /> font-family</label><br />
+        <label class="opcao"><input type="radio" name="q22" value="2" /> text-font</label><br />
+        <label class="opcao"><input type="radio" name="q22" value="3" /> typeface</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>23. Qual unidade CSS é relativa ao tamanho da fonte do elemento?</h3>
+        <label class="opcao"><input type="radio" name="q23" value="0" /> px</label><br />
+        <label class="opcao"><input type="radio" name="q23" value="1" /> em</label><br />
+        <label class="opcao"><input type="radio" name="q23" value="2" /> %</label><br />
+        <label class="opcao"><input type="radio" name="q23" value="3" /> rem</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>24. Qual tag HTML representa conteúdo independente e reutilizável?</h3>
+        <label class="opcao"><input type="radio" name="q24" value="0" /> &lt;div&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q24" value="1" /> &lt;article&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q24" value="2" /> &lt;span&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q24" value="3" /> &lt;main&gt;</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>25. Qual propriedade CSS define o espaçamento entre letras?</h3>
+        <label class="opcao"><input type="radio" name="q25" value="0" /> letter-spacing</label><br />
+        <label class="opcao"><input type="radio" name="q25" value="1" /> word-spacing</label><br />
+        <label class="opcao"><input type="radio" name="q25" value="2" /> line-height</label><br />
+        <label class="opcao"><input type="radio" name="q25" value="3" /> spacing</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>26. Qual seletor CSS aplica estilo a todos os elementos?</h3>
+        <label class="opcao"><input type="radio" name="q26" value="0" /> *</label><br />
+        <label class="opcao"><input type="radio" name="q26" value="1" /> all</label><br />
+        <label class="opcao"><input type="radio" name="q26" value="2" /> body</label><br />
+        <label class="opcao"><input type="radio" name="q26" value="3" /> root</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>27. Qual propriedade CSS define a altura da linha de texto?</h3>
+        <label class="opcao"><input type="radio" name="q27" value="0" /> line-height</label><br />
+        <label class="opcao"><input type="radio" name="q27" value="1" /> height</label><br />
+        <label class="opcao"><input type="radio" name="q27" value="2" /> font-size</label><br />
+        <label class="opcao"><input type="radio" name="q27" value="3" /> spacing</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>28. Qual tag HTML representa uma área de navegação?</h3>
+        <label class="opcao"><input type="radio" name="q28" value="0" /> &lt;nav&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q28" value="1" /> &lt;menu&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q28" value="2" /> &lt;aside&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q28" value="3" /> &lt;header&gt;</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>29. Qual propriedade CSS define a largura de um elemento?</h3>
+        <label class="opcao"><input type="radio" name="q29" value="0" /> width</label><br />
+        <label class="opcao"><input type="radio" name="q29" value="1" /> size</label><br />
+        <label class="opcao"><input type="radio" name="q29" value="2" /> length</label><br />
+        <label class="opcao"><input type="radio" name="q29" value="3" /> dimension</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>30. Qual tag HTML representa o conteúdo principal da página?</h3>
+        <label class="opcao"><input type="radio" name="q30" value="0" /> &lt;main&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q30" value="1" /> &lt;body&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q30" value="2" /> &lt;section&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q30" value="3" /> &lt;content&gt;</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>31. O que significa HTML?</h3>
+        <label class="opcao"><input type="radio" name="q31" value="0" /> Hyper Tool Markup Language</label><br />
+        <label class="opcao"><input type="radio" name="q31" value="1" /> Hyper Text Markup Language</label><br />
+        <label class="opcao"><input type="radio" name="q31" value="2" /> High Text Machine Language</label><br />
+        <label class="opcao"><input type="radio" name="q31" value="3" /> Hyperlink and Text Markup Language</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>32. Qual comando Git inicializa um repositório local?</h3>
+        <label class="opcao"><input type="radio" name="q32" value="0" /> git start</label><br />
+        <label class="opcao"><input type="radio" name="q32" value="1" /> git init</label><br />
+        <label class="opcao"><input type="radio" name="q32" value="2" /> git create</label><br />
+        <label class="opcao"><input type="radio" name="q32" value="3" /> git new</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>33. Qual linguagem é usada para estilizar páginas web?</h3>
+        <label class="opcao"><input type="radio" name="q33" value="0" /> HTML</label><br />
+        <label class="opcao"><input type="radio" name="q33" value="1" /> CSS</label><br />
+        <label class="opcao"><input type="radio" name="q33" value="2" /> JavaScript</label><br />
+        <label class="opcao"><input type="radio" name="q33" value="3" /> Python</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>34. Qual comando Git envia alterações para o repositório remoto?</h3>
+        <label class="opcao"><input type="radio" name="q34" value="0" /> git push</label><br />
+        <label class="opcao"><input type="radio" name="q34" value="1" /> git send</label><br />
+        <label class="opcao"><input type="radio" name="q34" value="2" /> git upload</label><br />
+        <label class="opcao"><input type="radio" name="q34" value="3" /> git deploy</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>35. Qual é a função do comando <code>console.log()</code> em JavaScript?</h3>
+        <label class="opcao"><input type="radio" name="q35" value="0" /> Criar uma variável</label><br />
+        <label class="opcao"><input type="radio" name="q35" value="1" /> Exibir mensagens no console</label><br />
+        <label class="opcao"><input type="radio" name="q35" value="2" /> Estilizar elementos</label><br />
+        <label class="opcao"><input type="radio" name="q35" value="3" /> Criar um botão</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>36. Qual estrutura de repetição existe em JavaScript?</h3>
+        <label class="opcao"><input type="radio" name="q36" value="0" /> repeat</label><br />
+        <label class="opcao"><input type="radio" name="q36" value="1" /> loop</label><br />
+        <label class="opcao"><input type="radio" name="q36" value="2" /> for</label><br />
+        <label class="opcao"><input type="radio" name="q36" value="3" /> iterate</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>37. Qual é a função do <code>git clone</code>?</h3>
+        <label class="opcao"><input type="radio" name="q37" value="0" /> Criar um novo repositório</label><br />
+        <label class="opcao"><input type="radio" name="q37" value="1" /> Copiar um repositório remoto</label><br />
+        <label class="opcao"><input type="radio" name="q37" value="2" /> Atualizar o repositório local</label><br />
+        <label class="opcao"><input type="radio" name="q37" value="3" /> Apagar um repositório</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>38. Qual tag HTML representa uma lista ordenada?</h3>
+        <label class="opcao"><input type="radio" name="q38" value="0" /> &lt;ul&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q38" value="1" /> &lt;li&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q38" value="2" /> &lt;ol&gt;</label><br />
+        <label class="opcao"><input type="radio" name="q38" value="3" /> &lt;list&gt;</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>39. Qual comando Git exibe o status atual do repositório?</h3>
+        <label class="opcao"><input type="radio" name="q39" value="0" /> git check</label><br />
+        <label class="opcao"><input type="radio" name="q39" value="1" /> git status</label><br />
+        <label class="opcao"><input type="radio" name="q39" value="2" /> git log</label><br />
+        <label class="opcao"><input type="radio" name="q39" value="3" /> git info</label>
+      </div>
+      
+      <div class="pergunta">
+        <h3>40. Qual linguagem é usada para manipular o DOM em páginas web?</h3>
+        <label class="opcao"><input type="radio" name="q40" value="0" /> CSS</label><br />
+        <label class="opcao"><input type="radio" name="q40" value="1" /> HTML</label><br />
+        <label class="opcao"><input type="radio" name="q40" value="2" /> JavaScript</label><br />
+        <label class="opcao"><input type="radio" name="q40" value="3" /> SQL</label>
+      </div>      
+
+      <script>
+        function verificarRespostas() {
+          const respostasCorretas = {
+            q1: 1, q2: 1, q3: 2, q4: 2, q5: 0, q6: 1, q7: 0, q8: 2, q9: 0, q10: 1,
+            q11: 1, q12: 1, q13: 1, q14: 1, q15: 2, q16: 1, q17: 1, q18: 1, q19: 1, q20: 1,
+            q21: 2, q22: 1, q23: 1, q24: 1, q25: 0, q26: 0, q27: 0, q28: 0, q29: 0, q30: 0,
+            q31: 1, q32: 1, q33: 1, q34: 0, q35: 1, q36: 2, q37: 1, q38: 2, q39: 1, q40: 2
+          };
+        
+          let acertos = 0;
+        
+          for (let i = 1; i <= 40; i++) {
+            const resposta = document.querySelector(`input[name="q${i}"]:checked`);
+            if (resposta && parseInt(resposta.value) === respostasCorretas[`q${i}`]) {
+              acertos++;
+            }
+          }
+        
+          const resultado = document.getElementById("resultado");
+          const certificado = document.getElementById("certificado");
+        
+          if (acertos >= 35) {
+            resultado.textContent = `Parabéns! Você acertou ${acertos} de 40 e desbloqueou o certificado.`;
+            certificado.style.display = "block";
+            localStorage.setItem("quizConcluido", "sim");
+          } else {
+            resultado.textContent = `Você acertou ${acertos} de 40. Estude mais e tente novamente para desbloquear o certificado.`;
+            certificado.style.display = "none";
+          }
+        }
+        </script>
+
+<div id="certificado" style="display:none;">
+    <a href="certificado.html">
+      <button>Gerar Certificado</button>
+    </a>
+  </div>
+</body>
+</html>
